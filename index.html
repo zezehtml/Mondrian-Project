@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mondrian Project</title>
+  <style>
+    /* 
+    Write your CSS here 
+    Gap Colour: #000
+    White: #F0F1EC
+    Red: #E72F24
+    Black: #232629
+    Blue: #004592
+    Yellow: #F9D01E
+
+    For dimensions, see dimensions.png image.
+    HINT: Remember you can't change the properties of grid lines.
+    But grid lines are transparent!
+    */
+
+    body{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .container{
+      height: 748px;
+      width: 748px;
+      display: grid;
+      grid-template-columns: 320px 198px 153px 50px;
+      grid-template-rows: 414px 130px 155px 20px;
+      gap: 9px;
+      background-color: black;
+
+    }
+
+    
+    .colour{
+      background-color:#F0F1EC ;
+    }
+    
+    .red{
+      background-color:#E72F24 ;
+    }
+
+    .first{
+      grid-column: span 3;
+    }
+
+    .second{
+      grid-row: span 2;
+    }
+
+    .third{
+      grid-area:2/2/4/4 ;
+    }
+
+    .blue{
+      background-color: #004592;
+      border-bottom: 10px solid black;
+    }
+
+    .fourth{
+      grid-row: span 2 ;
+    }
+
+    .yellow{
+      background-color:#F9D01E ;
+    }
+
+    .black{
+      background-color: black;
+    }
+
+  
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <div class="colour red"></div>
+    <div class="colour first"></div>
+    <div class="colour second"></div>
+    <div class="colour third"></div>
+    <div class="colour blue"></div>
+    <div class="colour fourth"></div>
+    <div class="colour"></div>
+    <div class="colour yellow"></div>
+    <div class="colour black"></div>
+
+  </div>
+</body>
+
+</html>
